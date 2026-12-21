@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title">
+<title id="title">Ashish Yadav — Co-Founder and CTO at MetaGlobal, full-stack developer</title>
+<rect width="1200" height="330" rx="26" fill="#10152b"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<circle cx="66" cy="66" r="9" fill="#57e4bd"/>
+<text x="90" y="74" fill="#57e4bd" font-weight="700" font-size="23" letter-spacing="3">BUILDING METAGLOBAL</text>
+<text x="50" y="190" fill="#fffaf0" font-weight="bold" font-size="105" letter-spacing="-4">Ashish Yadav<tspan fill="#ffcf38">.</tspan></text>
+<text x="56" y="266" fill="#ffcf38" font-size="32" font-weight="bold">Co-Founder &amp; CTO</text>
+<text x="365" y="266" fill="#fffaf0" font-size="32">/  Full-stack developer</text>
+</g>
+<g transform="translate(803 39)">
+<path fill="#8878ff" d="M0 0h126v126H0z"/><circle cx="63" cy="63" r="36" fill="#10152b"/>
+<path fill="#ffce39" d="M132 0h195v126H132z"/><path d="M175 86l48-48m-42 0h42v42M246 86l48-48m-42 0h42v42" stroke="#10152b" stroke-width="12" fill="none"/>
+<rect y="132" width="195" height="120" rx="60" fill="#55dfba"/><path d="M68 170l-25 22 25 22m60-44 25 22-25 22m-21-57-19 70" stroke="#10152b" fill="none" stroke-width="11"/>
+<path fill="#ff7460" d="M201 252V132h126a120 120 0 0 1-120 120z"/>
+</g></svg>
