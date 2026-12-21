@@ -1,29 +1,35 @@
-# Hi, I’m Ashish Yadav
+![Ashish Yadav • Co-Founder and CTO at MetaGlobal • Full-stack developer](./ashish.svg)
 
-**Co-Founder & CTO at [MetaGlobal Private Limited](https://metaglobal.in/) · Full-stack developer · Prayagraj, India**
+<div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/ashish-yadav-6a2395260/)  ·  [Portfolio](https://metaglobal.in/portfolio)  ·  [YouTube](https://www.youtube.com/@Ashu_Knows)  ·  [X](https://x.com/ashu_knows_tech)
+[📸 Instagram · @ashu_knows](https://www.instagram.com/ashu_knows/)　•　[LinkedIn](https://www.linkedin.com/in/ashish-yadav-6a2395260/)　•　[YouTube](https://www.youtube.com/@Ashu_Knows)　•　[X](https://x.com/ashu_knows_tech)　•　[Portfolio ↗](https://metaglobal.in/portfolio)
 
-I lead technology at MetaGlobal and write code for the products we deliver. My favourite question when we start a project is **what happens after someone clicks “Enquire”?**
+</div>
 
-For a film studio, that click can lead to a quote, a shoot date and weeks of coordination. I build the software that connects those steps, from the public website to the tools the team uses every day.
+## 👋 I’m Ashish, a developer building a company in Prayagraj.
 
-## Selected work at MetaGlobal
+I co-founded [MetaGlobal Private Limited](https://metaglobal.in/) and lead our engineering work. I still write code. My favourite part of the job is taking a question from a client call and turning it into something their team can use.
 
-| Project | What our team built |
+**What happens after someone clicks “Enquire”?** For a film studio, the next steps might involve a quote, a shoot date and three people coordinating a crew. That’s how a conversation about a portfolio website can turn into a production dashboard.
+
+## 🚀 What we’ve built at MetaGlobal
+
+| Project | The problem we worked on |
 | :--- | :--- |
-| [VeCrafs](https://metaglobal.in/case-studies/vecrafs-website-production-management-platform-84561fcf) | A film portfolio connected to enquiries, quotes and scheduling, with separate dashboards for clients, staff and admins. |
-| [DMXCINEMA](https://metaglobal.in/case-studies/dmxcinema) | A studio website where clients can explore films, schedule meetings and make payments through a connected client portal. |
-| [DawaBill](https://dawabill.com/) | Pharmacy software for billing and tracking medicine stock by batch. |
+| 🟣 **[Muko Studio ↗](https://www.mukostudio.in/)** | How do you show the range of a design studio’s work? We built a portfolio that puts brand identities, packaging and graphic design front and centre. |
+| 🟡 **[VeCrafs ↗](https://metaglobal.in/case-studies/vecrafs-website-production-management-platform-84561fcf)** | How does a film enquiry become a scheduled shoot? We connected the public portfolio to quotes, scheduling and dashboards for clients, staff and admins. |
+| 🟢 **[DawaBill ↗](https://dawabill.com/)** | How does a pharmacy track which batch it sells? We brought billing and batch-level inventory into one system. |
 
-## Tools I use
+## 🛠️ Inside my stack
 
-**Frontend**   TypeScript · JavaScript · React · Next.js  
-**Backend**   Node.js · Express · PostgreSQL · MongoDB · Supabase  
-**Delivery**   GitHub Actions · AWS
+**Interfaces**　TypeScript · JavaScript · React · Next.js  
+**APIs & data**　Node.js · Express · PostgreSQL · MongoDB · Supabase  
+**Deployment**　GitHub Actions · AWS
 
-## On GitHub
+Explore the code behind my [lead management system](https://github.com/asheesh-yadav/Lead-Management-System) and [TypeScript task manager](https://github.com/asheesh-yadav/Earnest-Data-Analytics).
 
-Explore my [lead management system](https://github.com/asheesh-yadav/Lead-Management-System) or my [TypeScript task management project](https://github.com/asheesh-yadav/Earnest-Data-Analytics).
+## 🎬 From developer to co-founder
 
-I also document the shift from software developer to co-founder on [Ashu Knows](https://www.youtube.com/@Ashu_Knows). If you’re building a product or looking for a technical partner, [let’s connect on LinkedIn](https://www.linkedin.com/in/ashish-yadav-6a2395260/).
+I share the decisions, mistakes and everyday work of building MetaGlobal on [Instagram](https://www.instagram.com/ashu_knows/) and [YouTube](https://www.youtube.com/@Ashu_Knows).
+
+**Building something of your own?** [Tell me about it on LinkedIn ↗](https://www.linkedin.com/in/ashish-yadav-6a2395260/)
